@@ -5,6 +5,20 @@ All notable changes to the UUID library will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.5] - 2024-12-18
+
+### Added
+- Added serialization support through two new packages:
+  - `UUID.Serialization.System` for System.Text.Json
+  - `UUID.Serialization.Newtonsoft` for Newtonsoft.Json
+- Added comprehensive serialization documentation
+- Added benchmark projects for serialization performance testing
+- Added serialization examples in wiki and documentation
+
+### Changed
+- Updated project structure to include serialization packages
+- Enhanced documentation with serialization guidelines
+
 ## [1.0.2] - 2024-12-18
 
 ### Added
