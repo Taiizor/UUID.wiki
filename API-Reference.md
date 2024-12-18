@@ -35,6 +35,10 @@ public UUID(ulong timestamp, ulong random)
 |--------|------------|-------------|-------------|
 | `Parse(string)` | `input: string` | `UUID` | Creates UUID from string |
 | `TryParse(string?, out UUID)` | `input: string?, result: out UUID` | `bool` | Safe parsing operation |
+| `FromBase64(string)` | `base64: string` | `UUID` | Creates UUID from Base64 string |
+| `TryFromBase64(string, out UUID)` | `base64: string, result: out UUID` | `bool` | Safe Base64 parsing operation |
+| `FromByteArray(byte[])` | `bytes: byte[]` | `UUID` | Creates UUID from byte array |
+| `TryFromByteArray(byte[], out UUID)` | `bytes: byte[], result: out UUID` | `bool` | Safe byte array parsing operation |
 
 #### Conversion Methods
 
@@ -43,6 +47,7 @@ public UUID(ulong timestamp, ulong random)
 | `FromGuid(Guid)` | `guid: Guid` | `UUID` | Creates UUID from Guid |
 | `TryWriteBytes(byte[])` | `destination: byte[]` | `bool` | Writes to byte array |
 | `TryWriteStringify(char[])` | `destination: char[]` | `bool` | Writes to char array |
+| `TryWriteBytes(Span<byte>)` | `destination: Span<byte>` | `bool` | Writes to byte span |
 
 ### Operators
 

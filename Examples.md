@@ -197,3 +197,94 @@ public class OptimizedUUIDProcessor
     }
 }
 ```
+
+### 9. Format Conversions
+
+```csharp
+public class FormatExample
+{
+    public void DemonstrateFormats()
+    {
+        var uuid = new UUID();
+
+        // String formats
+        string standard = uuid.ToString();
+        string base32 = uuid.ToBase32();  // URL-safe
+        string base64 = uuid.ToBase64();  // Most compact
+
+        Console.WriteLine($"Standard: {standard}");
+        Console.WriteLine($"Base32: {base32}");
+        Console.WriteLine($"Base64: {base64}");
+
+        // Convert back from Base64
+        UUID fromBase64 = UUID.FromBase64(base64);
+        Console.WriteLine($"Restored from Base64: {fromBase64}");
+
+        // Safe parsing with TryFromBase64
+        if (UUID.TryFromBase64(base64, out UUID parsed))
+        {
+            Console.WriteLine($"Successfully parsed: {parsed}");
+        }
+    }
+}
+```
+
+### 10. Byte Array Operations
+
+```csharp
+public class ByteArrayExample
+{
+    public void DemonstrateByteOperations()
+    {
+        var uuid = new UUID();
+
+        // Convert to byte array
+        byte[] bytes = uuid.ToByteArray();
+        Console.WriteLine($"As bytes: {BitConverter.ToString(bytes)}");
+
+        // Convert back from bytes
+        UUID fromBytes = UUID.FromByteArray(bytes);
+        Console.WriteLine($"Restored from bytes: {fromBytes}");
+
+        // Using Span<byte> for better performance
+        Span<byte> buffer = stackalloc byte[16];
+        if (uuid.TryWriteBytes(buffer))
+        {
+            Console.WriteLine($"Written to span: {BitConverter.ToString(buffer.ToArray())}");
+        }
+
+        // Safe parsing with TryFromByteArray
+        if (UUID.TryFromByteArray(bytes, out UUID parsed))
+        {
+            Console.WriteLine($"Successfully parsed from bytes: {parsed}");
+        }
+    }
+}
+```
+
+### 11. Guid Conversions
+
+```csharp
+public class GuidExample
+{
+    public void DemonstrateGuidConversions()
+    {
+        // Create a new UUID
+        var uuid = new UUID();
+
+        // Implicit conversion to Guid
+        Guid guid = uuid;
+        Console.WriteLine($"As Guid: {guid}");
+
+        // Implicit conversion from Guid
+        UUID fromGuid = guid;
+        Console.WriteLine($"Back to UUID: {fromGuid}");
+
+        // Using explicit methods if needed
+        Guid guidExplicit = uuid.ToGuid();
+        UUID uuidExplicit = UUID.FromGuid(guidExplicit);
+
+        // Verify equality
+        Console.WriteLine($"Equal after conversion: {uuid == uuidExplicit}");
+    }
+}

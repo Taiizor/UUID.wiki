@@ -48,6 +48,124 @@ uuid.TryWriteStringify(buffer);
 - Base32 (URL-safe)
 - Base64
 
+## String Format Questions
+
+### Which string format should I use?
+
+- **Standard format** (32 characters): Best for human readability and debugging
+  ```csharp
+  string standard = uuid.ToString(); // "0123456789abcdef0123456789abcdef"
+  ```
+
+- **Base32 format** (26 characters): Best for URLs and file names
+  ```csharp
+  string base32 = uuid.ToBase32(); // "028T5CY4TQKFF028T5CY4TQKFF"
+  ```
+
+- **Base64 format** (24 characters): Best for storage efficiency
+  ```csharp
+  string base64 = uuid.ToBase64(); // "782riWdFIwHvzauJZ0UjAQ=="
+  ```
+
+### How do I convert between different formats?
+
+```csharp
+// Create a UUID
+var uuid = new UUID();
+
+// Convert to different formats
+string base64 = uuid.ToBase64();
+string base32 = uuid.ToBase32();
+string standard = uuid.ToString();
+
+// Convert back from Base64
+UUID fromBase64 = UUID.FromBase64(base64);
+
+// Safe parsing from Base64
+if (UUID.TryFromBase64(base64, out UUID parsed))
+{
+    Console.WriteLine($"Successfully parsed: {parsed}");
+}
+```
+
+### How do I handle conversion errors?
+
+Always use Try* methods when parsing untrusted input:
+
+```csharp
+// Safe Base64 parsing
+if (UUID.TryFromBase64(base64String, out UUID uuid))
+{
+    // Success
+    Console.WriteLine($"Parsed UUID: {uuid}");
+}
+else
+{
+    // Handle invalid input
+    Console.WriteLine("Invalid Base64 string");
+}
+
+// Safe byte array parsing
+if (UUID.TryFromByteArray(bytes, out UUID fromBytes))
+{
+    // Success
+    Console.WriteLine($"Parsed UUID: {fromBytes}");
+}
+else
+{
+    // Handle invalid input
+    Console.WriteLine("Invalid byte array");
+}
+```
+
+## Byte Array Operations
+
+### How do I work with byte arrays?
+
+```csharp
+var uuid = new UUID();
+
+// Convert to byte array
+byte[] bytes = uuid.ToByteArray();
+
+// Convert back from bytes
+UUID fromBytes = UUID.FromByteArray(bytes);
+
+// Write directly to a pre-allocated buffer
+byte[] buffer = new byte[16];
+if (uuid.TryWriteBytes(buffer))
+{
+    // Use buffer
+}
+
+// Use Span<byte> for better performance
+Span<byte> span = stackalloc byte[16];
+if (uuid.TryWriteBytes(span))
+{
+    // Use span
+}
+```
+
+## Guid Conversions
+
+### How do I convert between UUID and Guid?
+
+UUID provides implicit conversion operators for seamless integration:
+
+```csharp
+// From UUID to Guid
+UUID uuid = new UUID();
+Guid guid = uuid; // Implicit conversion
+
+// From Guid to UUID
+Guid systemGuid = Guid.NewGuid();
+UUID fromGuid = systemGuid; // Implicit conversion
+
+// Explicit methods if needed
+Guid guidExplicit = uuid.ToGuid();
+UUID uuidExplicit = UUID.FromGuid(guidExplicit);
+```
+
 ## Performance Questions
 
 ### What's the generation speed?
