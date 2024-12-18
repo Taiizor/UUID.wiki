@@ -176,6 +176,5 @@ public string ThreadSafeToString(UUID uuid)
 
 ## Additional Resources
 
-- [Performance](Performance) documentation
 - [BenchmarkDotNet](https://benchmarkdotnet.org/) documentation
 - [.NET Performance Best Practices](https://docs.microsoft.com/en-us/dotnet/core/performance/)
