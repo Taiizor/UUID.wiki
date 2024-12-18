@@ -35,7 +35,7 @@ Bytes allocated per operation:
 
 | Operation          | Bytes |
 |-------------------|-------|
-| New UUID          | 16    |
+| New               | 16    |
 | Parse             | 24    |
 | ToString          | 32    |
 | ToBase32          | 26    |
