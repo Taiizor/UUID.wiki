@@ -171,7 +171,8 @@ public string ThreadSafeToString(UUID uuid)
     return uuid.TryWriteStringify(buffer)
         ? new string(buffer)
         : uuid.ToString();
-}```
+}
+```
 
 ## Additional Resources
 
