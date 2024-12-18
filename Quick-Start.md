@@ -45,9 +45,9 @@ byte[] bytes = id.ToByteArray();
 
 ```csharp
 // UUID to GUID
-Guid guid = (Guid)id;
+Guid guid = id;
 
-// GUID to UUID (implicit conversion)
+// GUID to UUID
 UUID fromGuid = guid;
 ```
 
