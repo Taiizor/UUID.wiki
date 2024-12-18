@@ -22,7 +22,7 @@ Operations per second (higher is better):
 
 Operations per second (higher is better):
 
-| Operation    | UUID    | System.Guid | UUID.Net | NUlid    |
+| Operation   | UUID    | Guid        | UUID.Net | NUlid    |
 |-------------|---------|-------------|----------|----------|
 | Generation  | 20.5M   | 15.2M       | 12.8M    | 14.1M    |
 | Parse       | 12.8M   | 8.9M        | 7.2M     | 8.1M     |

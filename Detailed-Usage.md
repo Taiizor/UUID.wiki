@@ -64,7 +64,7 @@ if (id.TryWriteStringify(buffer))
 
 ## GUID Integration
 
-UUIDs are fully compatible with System.Guid:
+UUIDs are fully compatible with Guid:
 
 ```csharp
 // UUID -> Guid

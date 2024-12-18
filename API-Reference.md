@@ -27,7 +27,7 @@ public UUID(ulong timestamp, ulong random)
 | `ToBase32()` | `string` | 26-character Base32 encoded string |
 | `ToBase64()` | `string` | Base64 encoded string |
 | `ToByteArray()` | `byte[]` | 16-byte array |
-| `ToGuid()` | `Guid` | System.Guid conversion |
+| `ToGuid()` | `Guid` | Guid conversion |
 
 #### Parse Methods
 
