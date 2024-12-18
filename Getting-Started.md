@@ -25,14 +25,14 @@ using UUID;
 UUID id = new UUID();
 
 // Get string representation
-string idString = id.ToString(); // "550e8400-e29b-41d4-a716-446655440000"
+string idString = id.ToString(); // "0123456789abcdef0123456789abcdef"
 ```
 
 ### 2. Parse UUID from String
 
 ```csharp
 // Parse from string
-string uuidString = "550e8400-e29b-41d4-a716-446655440000";
+string uuidString = "0123456789abcdef0123456789abcdef";
 UUID parsed = UUID.Parse(uuidString);
 
 // Try parse (safer)
