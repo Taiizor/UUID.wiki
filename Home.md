@@ -45,4 +45,4 @@ The UUID library is optimized for high-performance scenarios. Visit the [Perform
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/Taiizor/UUID/blob/develop/LICENSE) file for details.
