@@ -13,11 +13,8 @@ The UUID library is designed with the following principles:
 ### 1. UUID Struct
 
 ```csharp
-public readonly struct UUID : IEquatable<UUID>, IComparable<UUID>, IComparable
+public readonly partial struct UUID(ulong timestamp, ulong random) : IEquatable<UUID>, IComparable<UUID>, IComparable
 {
-    private readonly ulong _timestamp;
-    private readonly ulong _random;
-    
     // Implementation details...
 }
 ```
