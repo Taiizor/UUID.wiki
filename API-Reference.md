@@ -50,7 +50,7 @@ public UUID(ulong timestamp, ulong random)
 
 ```csharp
 public static implicit operator UUID(Guid guid)
-public static explicit operator Guid(UUID uuid)
+public static implicit operator Guid(UUID uuid)
 ```
 
 #### Comparison Operators
