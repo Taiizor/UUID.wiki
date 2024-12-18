@@ -2,10 +2,11 @@
 
 A modern, high-performance, and secure UUID (Universally Unique Identifier) implementation.
 
-[![.NET Framework](https://img.shields.io/badge/.NET%20Framework-%3E%3D%204.6.1-blue.svg)](https://www.microsoft.com/net/download/windows)
+[![.NET Framework](https://img.shields.io/badge/.NET%20Framework-%3E%3D%204.8-blue.svg)](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
 [![.NET Standard](https://img.shields.io/badge/.NET%20Standard-2.0-blue.svg)](https://docs.microsoft.com/en-us/dotnet/standard/net-standard)
-[![C#](https://img.shields.io/badge/language-C%23-blue.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![NuGet](https://img.shields.io/nuget/v/UUID.svg)](https://www.nuget.org/packages/UUID/)
+[![.NET](https://img.shields.io/badge/.NET-%3E%3D6.0-blue)](https://www.microsoft.com/net/download/windows)
+[![C#](https://img.shields.io/badge/Language-C%23-blue.svg)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+[![NuGet](https://img.shields.io/nuget/v/UUID.svg?label=NuGet)](https://www.nuget.org/packages/UUID/)
 
 ## 🚀 Features
 
