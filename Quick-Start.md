@@ -1,11 +1,5 @@
 # 🚀 Quick Start
 
-## Installation
-
-```csharp
-using UUID;
-```
-
 ## Basic Usage
 
 ### Creating UUIDs
