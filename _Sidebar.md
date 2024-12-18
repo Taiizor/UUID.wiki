@@ -9,6 +9,7 @@
 ## In-Depth Guide
 - [Detailed Usage](Detailed-Usage)
 - [API Reference](API-Reference)
+- [Serialization](Serialization)
 - [Architecture](Architecture)
 - [Performance](Performance)
 - [Benchmarks](Benchmarks)
