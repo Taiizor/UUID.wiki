@@ -71,13 +71,13 @@ UUIDs are fully compatible with System.Guid:
 UUID id = new UUID();
 Guid guid = id.ToGuid();
 // or
-guid = (Guid)id;
+guid = id;
 
 // Guid -> UUID
 Guid originalGuid = Guid.NewGuid();
 UUID fromGuid = UUID.FromGuid(originalGuid);
 // or
-fromGuid = originalGuid; // Implicit conversion
+fromGuid = originalGuid;
 ```
 
 ## Comparison and Sorting
