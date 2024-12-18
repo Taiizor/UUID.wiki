@@ -19,8 +19,6 @@ dotnet add package UUID
 ### 1. Create a New UUID
 
 ```csharp
-using UUID;
-
 // Create a new UUID
 UUID id = new UUID();
 
