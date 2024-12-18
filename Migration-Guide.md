@@ -73,13 +73,13 @@ SqlMapper.AddTypeHandler(new UUIDTypeHandler());
 UUID uuid = new UUID();
 
 // Standard format
-string standard = uuid.ToString();  // "550e8400-e29b-41d4-a716-446655440000"
+string standard = uuid.ToString();  // "0123456789abcdef0123456789abcdef"
 
 // URL-safe format
-string urlSafe = uuid.ToBase32();   // "AKHOIABOJNKR2NUWIRSEIAAA"
+string urlSafe = uuid.ToBase32();   // "028T5CY4TQKFF028T5CY4TQKFF"
 
 // Base64 format
-string base64 = uuid.ToBase64();    // "VQ6EAOKbQdSnFkRmVUQAAA=="
+string base64 = uuid.ToBase64();    // "782riWdFIwHvzauJZ0UjAQ=="
 ```
 
 ### Performance Optimization
