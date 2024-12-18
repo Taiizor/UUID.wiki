@@ -11,12 +11,12 @@ The UUID library is optimized for high performance:
 
 ## Benchmark Results
 
-The following benchmarks were run on .NET 7.0, Intel i7-12700K CPU @ 3.60GHz:
+The following benchmarks were run on .NET 9.0, Intel i7-12700K CPU @ 3.60GHz:
 
 ```
 BenchmarkDotNet v0.13.5
 Intel Core i7-12700K CPU 3.60GHz (Alder Lake), 1 CPU, 20 logical cores and 12 physical cores
-.NET SDK 7.0.100
+.NET SDK 9.0.101
 ```
 
 ### UUID Generation
