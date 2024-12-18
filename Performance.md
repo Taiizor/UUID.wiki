@@ -23,7 +23,7 @@ Intel Core i7-12700K CPU 3.60GHz (Alder Lake), 1 CPU, 20 logical cores and 12 ph
 
 | Method          | Mean      | Error    | StdDev   | Allocated |
 |----------------|-----------|----------|-----------|-----------|
-| New()          | 22.31 ns  | 0.453 ns | 0.424 ns | 0 B      |
+| New            | 22.31 ns  | 0.453 ns | 0.424 ns | 0 B      |
 | Constructor    | 22.28 ns  | 0.447 ns | 0.418 ns | 0 B      |
 | Parse          | 89.42 ns  | 1.234 ns | 1.154 ns | 0 B      |
 | FromGuid       | 12.84 ns  | 0.267 ns | 0.250 ns | 0 B      |
