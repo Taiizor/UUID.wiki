@@ -7,15 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.7] - 2024-12-23
 
-### Added
-- Added `NewCompactExtended()` and `NewCompactExtendedWithTime()` methods
-  - New methods for generating UUIDs with 12 characters
-  - Enhanced uniqueness guarantees
-  - Timestamp support
-  - Improved support for sortable UUIDs
-
 ### Changed
 - Updated documentation for `NewCompact()` and `NewCompactWithTime()` methods
+  - New methods for generating UUIDs with 12 characters
   - Added probabilistic uniqueness warnings
   - Detailed usage scenarios
   - Specified limitations and recommendations
