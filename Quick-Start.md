@@ -19,7 +19,7 @@ UUID id = UUID.New();
 string str = id.ToString();
 
 // Parse from string
-UUID parsed = UUID.Parse("0123456789abcdef0123456789abcdef");
+UUID parsed = UUID.Parse("0123456789ABCDEF0123456789ABCDEF");
 
 // Safe parsing
 if (UUID.TryParse(input, out UUID result))

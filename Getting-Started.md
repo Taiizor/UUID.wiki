@@ -23,14 +23,14 @@ dotnet add package UUID
 UUID id = new UUID();
 
 // Get string representation
-string idString = id.ToString(); // "0123456789abcdef0123456789abcdef"
+string idString = id.ToString(); // "0123456789ABCDEF0123456789ABCDEF"
 ```
 
 ### 2. Parse UUID from String
 
 ```csharp
 // Parse from string
-string uuidString = "0123456789abcdef0123456789abcdef";
+string uuidString = "0123456789ABCDEF0123456789ABCDEF";
 UUID parsed = UUID.Parse(uuidString);
 
 // Try parse (safer)

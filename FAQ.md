@@ -54,7 +54,7 @@ uuid.TryWriteStringify(buffer);
 
 - **Standard format** (32 characters): Best for human readability and debugging
   ```csharp
-  string standard = uuid.ToString(); // "0123456789abcdef0123456789abcdef"
+  string standard = uuid.ToString(); // "0123456789ABCDEF0123456789ABCDEF"
   ```
 
 - **Base32 format** (26 characters): Best for URLs and file names

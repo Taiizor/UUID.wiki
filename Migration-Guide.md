@@ -73,7 +73,7 @@ SqlMapper.AddTypeHandler(new UUIDTypeHandler());
 UUID uuid = new UUID();
 
 // Standard format
-string standard = uuid.ToString();  // "0123456789abcdef0123456789abcdef"
+string standard = uuid.ToString();  // "0123456789ABCDEF0123456789ABCDEF"
 
 // URL-safe format
 string urlSafe = uuid.ToBase32();   // "028T5CY4TQKFF028T5CY4TQKFF"
