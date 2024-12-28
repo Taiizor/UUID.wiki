@@ -41,13 +41,13 @@ string base64 = id.ToBase64();
 byte[] bytes = id.ToByteArray();
 ```
 
-### GUID Conversions
+### Guid Conversions
 
 ```csharp
-// UUID to GUID
+// UUID to Guid
 Guid guid = id;
 
-// GUID to UUID
+// Guid to UUID
 UUID fromGuid = guid;
 ```
 

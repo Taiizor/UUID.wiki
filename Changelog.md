@@ -55,7 +55,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial release of UUID library
 - Basic UUID generation functionality
 - Thread-safe operations
-- GUID compatibility
+- Guid compatibility
 - String format support (Hex, Base32, Base64)
 - Comprehensive unit tests
 - Performance benchmarks

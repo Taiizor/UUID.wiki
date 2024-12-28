@@ -41,14 +41,14 @@ if (UUID.TryParse(uuidString, out result))
 }
 ```
 
-### 3. Convert to/from GUID
+### 3. Convert to/from Guid
 
 ```csharp
-// From GUID
+// From Guid
 Guid guid = Guid.NewGuid();
 UUID fromGuid = UUID.FromGuid(guid);
 
-// To GUID
+// To Guid
 Guid toGuid = fromGuid.ToGuid();
 ```
 

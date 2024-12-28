@@ -13,7 +13,7 @@ A modern, high-performance, and secure UUID (Universally Unique Identifier) impl
 - ⚡ **High Performance**: Optimized code structure
 - 🔒 **Security**: Cryptographically secure random number generation
 - 📅 **Sortable**: IDs are sortable by creation time
-- 🔄 **Multiple Formats**: Base32, Base64, and GUID conversion support
+- 🔄 **Multiple Formats**: Base32, Base64, and Guid conversion support
 - 🧵 **Thread-Safe**: Multi-threading support
 - 💻 **Platform Independent**: Works on all .NET platforms
 

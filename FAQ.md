@@ -23,7 +23,7 @@ UUID combines a timestamp with cryptographically secure random numbers to genera
 - Time-based ordering capabilities
 - Enhanced security through cryptographic randomness
 
-### What's the difference between UUID and GUID?
+### What's the difference between UUID and Guid?
 While both provide unique identifiers:
 - UUID offers enhanced performance
 - Includes time-based ordering

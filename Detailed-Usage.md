@@ -62,7 +62,7 @@ if (id.TryWriteStringify(buffer))
 }
 ```
 
-## GUID Integration
+## Guid Integration
 
 UUIDs are fully compatible with Guid:
 

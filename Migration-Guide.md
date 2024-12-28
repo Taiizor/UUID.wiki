@@ -1,6 +1,6 @@
 # 🔄 Migration Guide
 
-This guide helps you migrate from other UUID/GUID implementations to our UUID library.
+This guide helps you migrate from other UUID/Guid implementations to our UUID library.
 
 ## Migrating from Guid
 
