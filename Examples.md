@@ -170,34 +170,6 @@ public class UUIDGenerator
         await Task.WhenAll(tasks);
         return set;
     }
-
-    // Note: This example uses thread pool tasks, not actual concurrent threads
-    public async Task ConcurrentGeneration()
-    {
-        var tasks = Enumerable.Range(0, 1000)
-            .Select(_ => Task.Run(() => new UUID()))
-            .ToArray();
-
-        await Task.WhenAll(tasks);
-    }
-
-    // For true concurrent threads, consider using:
-    public void TrueConcurrentGeneration()
-    {
-        var threads = Enumerable.Range(0, 1000)
-            .Select(_ => new Thread(() => new UUID()))
-            .ToArray();
-
-        foreach (var thread in threads)
-        {
-            thread.Start();
-        }
-
-        foreach (var thread in threads)
-        {
-            thread.Join();
-        }
-    }
 }
 ```
 
