@@ -132,6 +132,29 @@ public async Task ConcurrentGeneration()
 | 100     | 2.31 ms  | 0.046 ms | 0.043 ms | 1.6 KB   |
 | 1000    | 23.12 ms | 0.462 ms | 0.432 ms | 16 KB    |
 
+## Comparison with Alternative Solutions
+
+### UUID vs Snowflake ID
+
+When choosing between UUID and Snowflake ID, consider these tradeoffs:
+
+#### Snowflake ID Advantages (64-bit)
+- Faster generation time
+- Reduced storage requirements for tables and indexes
+- Less network bandwidth usage
+- Shorter URLs when used in web applications
+
+#### UUID Advantages (128-bit)
+- No need for coordinated generation
+- Higher collision resistance
+- Wider compatibility with existing systems
+- Better for distributed systems without central coordination
+
+Choose based on your specific requirements for:
+- Performance vs Universality
+- Storage constraints vs Collision resistance
+- System architecture (distributed vs centralized)
+
 ## Memory Usage
 
 - UUID struct size: 16 bytes
