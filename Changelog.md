@@ -5,6 +5,33 @@ All notable changes to the UUID library will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.8] - 2025-01-04
+
+### Security
+- Replaced PRNG with true cryptographic random generation
+- Implemented direct use of RandomNumberGenerator for all UUID components
+- Enhanced thread isolation with thread-local buffers
+- Maintained full cryptographic security throughout the generation process
+
+### Performance
+- Implemented efficient batched random generation system
+- Reduced cryptographic operation calls by 128x through buffer reuse
+- Optimized thread-local buffer management
+- Minimized memory allocations with 1024-byte buffer strategy
+
+### Changed
+- Improved random number generation architecture
+- Enhanced thread-safety implementation
+- Updated buffer management system
+- Optimized variant bit handling
+
+### Documentation
+- Added cryptographic security implementation details
+- Updated performance benchmarks and metrics
+- Added buffer management technical documentation
+- Enhanced XML documentation for new components
+- Updated implementation guidelines
+
 ## [1.0.7] - 2024-12-23
 
 ### Changed
