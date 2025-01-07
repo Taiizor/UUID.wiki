@@ -5,6 +5,28 @@ All notable changes to the UUID library will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.9] - 2025-01-07
+
+### Added
+- Added `UUID.Empty` property for null-object pattern support
+- Added `SecureEquals` methods for timing-attack resistant comparisons
+- Added `GenerateOrdered` methods for bulk UUID creation
+- Added `FillParallel` methods for efficient array operations
+
+### Security
+- Implemented constant-time comparison methods
+- Enhanced protection against timing attacks
+- Added secure ordered generation capabilities
+
+### Performance
+- Optimized parallel UUID array generation
+- Added configurable threshold for parallel operations
+- Improved bulk generation efficiency
+
+### Changed
+- Enhanced array operations with timestamp support
+- Improved thread safety in parallel operations
+
 ## [1.0.8] - 2025-01-04
 
 ### Security
