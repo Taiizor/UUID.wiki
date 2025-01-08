@@ -5,6 +5,29 @@ All notable changes to the UUID library will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2025-01-08
+
+### Added
+- Full MessagePack serialization support via UUID.Serialization.MessagePack package
+- Custom UUIDFormatter for efficient binary serialization
+- Thread-safe MessagePack resolver implementation
+- Comprehensive error handling for MessagePack operations
+- Binary format validation with detailed error messages
+- Zero-allocation deserialization path optimization
+- Support for complex object serialization with MessagePack
+- Efficient handling of UUID collections and dictionaries
+
+### Changed
+- Updated MessagePack package dependency to version 3.1.1
+- Optimized binary format representation for UUIDs
+- Enhanced thread safety in serialization operations
+
+### Performance
+- Implemented efficient binary serialization
+- Minimized memory allocations in serialization paths
+- Optimized byte array handling for better performance
+- Reduced data size with compact binary representation
+
 ## [1.0.9] - 2025-01-07
 
 ### Added
