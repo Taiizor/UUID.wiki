@@ -5,6 +5,35 @@ All notable changes to the UUID library will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2025-04-01
+
+### Added
+- Full Dapper serialization support via UUID.Serialization.Dapper package
+- Entity Framework Core integration via UUID.Serialization.EntityFrameworkCore package
+- ReadOnlySpan<char> support for Parse and TryParse methods
+- ToFormattedString method for hyphenated UUID format
+- SecureEquals methods for timing attack prevention
+- Empty property for zero-value UUID representation
+- Three different handlers for Dapper with Base64, Binary and String formats
+- Custom UUID converter for EF Core
+- Dapper and EF Core demonstration projects
+
+### Security
+- Optimized random generation with secure batched buffer
+- Constant-time comparison operations
+- Enhanced protection against side-channel attacks
+
+### Performance
+- Improved random generation with secure batched buffer
+- Reduced memory allocations
+- Enhanced buffer management
+- Optimized comparison operations
+
+### Changed
+- Optimized converters for database operations
+- Expanded formatting and parsing capabilities
+- Improved error handling
+
 ## [1.1.0] - 2025-01-08
 
 ### Added
