@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Full Dapper serialization support via UUID.Serialization.Dapper package
-- Entity Framework Core integration via UUID.Serialization.EntityFrameworkCore package
+- Entity Framework Core integration via UUID.Serialization.Entity package
 - ReadOnlySpan<char> support for Parse and TryParse methods
 - ToFormattedString method for hyphenated UUID format
 - SecureEquals methods for timing attack prevention
