@@ -5,6 +5,31 @@ All notable changes to the UUID library will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.2] - 2026-09-06
+
+### Added
+- .NET 11 (`net11.0`) target framework support across core library, serialization, benchmark, demo, and test projects
+- .NET Framework 4.8.1 (`net481`) target framework support across library projects
+- .NET 10 (`net10.0`) target framework support
+- Microsoft.Testing.Platform runner integration for test projects
+- Interactive exit prompt (`Console.ReadKey()`) in demo applications
+- Added dotnet11 package source feed to NuGet configuration
+
+### Changed
+- Migrated Visual Studio solution from classic `.sln` to modern `.slnx` format
+- Upgraded test projects to xUnit v3 (`xunit.v3` and `xunit.runner.visualstudio` 3.1.4)
+- Modernized codebase collection initializations using C# collection expressions (`[]` and `[with]`)
+- Updated `MessagePack` package dependency to version 3.1.8
+- Updated `Dapper` package dependency to version 2.1.79
+- Updated `Newtonsoft.Json` package dependency to version 13.0.5-beta1
+- Updated `System.Text.Json` package dependency to version 11.0.0 preview / 9.0.5
+- Updated `Microsoft.EntityFrameworkCore` and `Microsoft.EntityFrameworkCore.Sqlite` dependencies
+- Updated `BenchmarkDotNet` to version 0.15.0
+- Updated `Microsoft.SourceLink.GitHub` to version 11.0.100-rc.2.26455.110
+- Updated GitHub Actions CI workflows for .NET 11 preview and `.slnx` build
+- Updated documentation web app (`.pages`) dependencies (Vue, Vue Router, ESLint, Vite)
+- Updated README documentation with updated .NET compatibility matrix and direct MIT license links
+
 ## [1.1.1] - 2025-04-01
 
 ### Added
